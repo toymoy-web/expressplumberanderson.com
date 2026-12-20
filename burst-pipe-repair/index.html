@@ -35,6 +35,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </style>
 
 <style id="service-hero-call-fit">.service-hero-early-call{display:none} .service-hero-early-call.service-hero-call-all{display:block;margin-block:.65rem .8rem} @media(max-width:600px){.service-hero-early-call{display:block;margin-block:.65rem .8rem}} .service-hero-early-call a{display:inline-flex;align-items:center;justify-content:center;max-inline-size:100%;min-block-size:44px;box-sizing:border-box;padding:.45rem 1rem;border:2px solid #fff;border-radius:.45rem;background:#322c69;color:white;font:inherit;font-weight:750;text-decoration:none}</style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head><body>
 <a class="skip-link" href="#main">Skip to main content</a>
 <div class="topbar"><div class="wrap"><div>Anderson, IN &amp; Madison County</div><div>Open 24/7 · <b>(765) 417-1135</b></div></div></div>
@@ -68,15 +73,17 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </div></div>
 <div class="page-photo-wrap"><img alt="A close-up of a repaired copper pipe section" class="page-photo" height="900" loading="lazy" src="/assets/images/burst-pipe-repair.webp" width="1200"/></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-e1" aria-labelledby="leadsmart-intake-e1-title">
 <h2 id="leadsmart-intake-e1-title">Frozen pipes and emergency water shutoff</h2>
 <p>Tell the dispatcher whether a pipe burst, water is still flowing or you need help with the emergency water shutoff. If a line stopped flowing during a freeze, mention it when asking about frozen pipe repair; a split may only become visible as the pipe thaws.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Still dealing with a burst pipe?</strong><p class="body-dispatch-text">Tell us where it burst and whether the water to that line is off.</p></div><a class="body-dispatch-call" href="tel:+17654171135">Call (765) 417-1135</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <div class="kick">Act Fast</div><h2 style="font-size:32px">What To Do In The First Five Minutes</h2>
 <p>A burst pipe is one of the few plumbing problems where speed genuinely limits damage. Shutting off the main water valve, usually near where the line enters the house or in the basement, stops the flow immediately while a technician is en route, which can be the difference between a wet floor and a flooded finished basement.</p><p>In Anderson, the most common cause is a hard freeze reaching an exposed or poorly insulated section of pipe, often in an unheated crawlspace, an exterior wall, or a garage. Water expands as it freezes, and the pipe usually splits along a straight section rather than at a fitting.</p>

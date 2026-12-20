@@ -35,6 +35,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </style>
 
 <style id="service-hero-call-fit">.service-hero-early-call{display:none} .service-hero-early-call.service-hero-call-all{display:block;margin-block:.65rem .8rem} @media(max-width:600px){.service-hero-early-call{display:block;margin-block:.65rem .8rem}} .service-hero-early-call a{display:inline-flex;align-items:center;justify-content:center;max-inline-size:100%;min-block-size:44px;box-sizing:border-box;padding:.45rem 1rem;border:2px solid #fff;border-radius:.45rem;background:#322c69;color:white;font:inherit;font-weight:750;text-decoration:none}</style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head><body>
 <a class="skip-link" href="#main">Skip to main content</a>
 <div class="topbar"><div class="wrap"><div>Anderson, IN &amp; Madison County</div><div>Open 24/7 · <b>(765) 417-1135</b></div></div></div>
@@ -68,15 +73,17 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </div></div>
 <div class="page-photo-wrap"><img alt="Trenchless pipe-bursting equipment during a sewer line replacement" class="page-photo" height="900" loading="lazy" src="/assets/images/sewer-line-replacement.webp" width="1200"/></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-s1" aria-labelledby="leadsmart-intake-s1-title">
 <h2 id="leadsmart-intake-s1-title">Sewer line repair, replacement and trenchless methods</h2>
 <p>Describe any crack, collapse, belly or damaged joint found on inspection. A cast iron, clay or Orangeburg sewer line can raise different replacement questions. Ask whether a short repair, open excavation, trenchless pipe lining or pipe bursting fits the condition and access. Lining and replacement are not the same job.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+17654171135">Call (765) 417-1135</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <div class="kick">Replacement Vs. Repair</div><h2 style="font-size:32px">When The Whole Line Needs To Go</h2>
 <p>Replacement is a different job from repair: instead of fixing one damaged section, the entire lateral line from the house to the city connection or septic system is taken out and replaced. That's the right call when a camera inspection finds damage repeated along the line's length rather than one localized problem, or when the pipe material itself, like original Orangeburg pipe found in some older Indiana homes, has reached the end of its usable life.</p><p>We confirm with camera footage before recommending full replacement over a repair, since replacement is a bigger job and shouldn't be the default answer without that evidence.</p>
